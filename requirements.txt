@@ -1,0 +1,4 @@
+beautifulsoup4==4.12.2
+pdfkit==1.0.0
+pygments==2.16.1
+requests==2.31.0
