@@ -1,7 +1,7 @@
 # Python to PDF Converter
 
 Конвертер Python кода в PDF с автоматическим добавлением условия задачи с сайта shkolkovo.online.
-
+![S2ZE Platform]([https://s2ze.com/image/github_1.jpg](https://github.com/R1cko27/pdf-generator/blob/main/img/image.png?raw=true))
 ## 📋 Требования
 
 Перед использованием необходимо установить:
